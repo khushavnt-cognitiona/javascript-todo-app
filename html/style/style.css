@@ -1,0 +1,30 @@
+li {
+  display: flex;
+  align-items: center;   /* checkbox + label ek line me */
+  gap: 15px;
+}
+
+.label-cont {
+  flex: 1;               /* title + button ko right side space */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: thistle;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.dtl-btn {
+  border: none;
+  background: transparent;
+  font-size: 18px;
+  cursor: pointer;
+}
+li input[type="checkbox"] {
+  width: 20px;
+  height: 30px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;  /* optional – but ok */
+  justify-content: center;
+}

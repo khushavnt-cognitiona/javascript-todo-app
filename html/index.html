@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo Application</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+      integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./style/style.css" />
+    <script
+      src="https://kit.fontawesome.com/0f73b2d67c.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <div
+      class="d-flex flex-column justify-content-center align-items-center p-5"
+    >
+      <h1 class="text-primary mb-4">Todo Application</h1>
+
+      <input
+        class="form-control w-75 border-primary"
+        type="text"
+        id="userIn"
+        placeholder="Enter your task"
+      />
+
+      <button onclick="onAddTodo()" class="btn btn-outline-primary mt-3">Add</button>
+      <br>
+      <p id="msg"></p>
+
+      <div class="w-75 mt-5">
+        <h3 class="text-secondary">List Your Task</h3>
+        <ul style="list-style: none" id="root" class="list-group"></ul>
+      </div>
+    </div>
+    <script src="./js/index.js"></script>
+  </body>
+</html>
