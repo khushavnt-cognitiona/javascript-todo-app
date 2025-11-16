@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Todo App</title>
+  <link rel="stylesheet" href="/html/style/abc.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <h2>Todo App</h2>
+
+    <input id="searchInput" type="text" placeholder="Search task...">
+
+    <div class="top-bar">
+      <input id="userIn" type="text" placeholder="Add a task">
+      <select id="prioritySelect">
+        <option value="Low">Low Priority</option>
+        <option value="Medium">Medium</option>
+        <option value="High">High (Important)</option>
+      </select>
+      <button onclick="onAddTodo()">Add</button>
+    </div>
+
+    <p id="msg"></p>
+
+    <div class="filters">
+      <button onclick="setFilter('all')">All</button>
+      <button onclick="setFilter('completed')">Completed</button>
+      <button onclick="setFilter('pending')">Pending</button>
+    </div>
+
+    <p id="count"></p>
+
+    <ul id="root"></ul>
+
+    <p id="emptyMsg" class="empty-text">✨ No tasks yet — add something!</p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

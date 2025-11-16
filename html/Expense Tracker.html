@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartExpense – Expense Tracker</title>
+
+  <!-- BOOTSTRAP -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+  />
+
+  <!-- FONT AWESOME -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./assets/styles.css">
+</head>
+
+<body class="bg-light">
+
+  <div class="container mt-5">
+
+    <div class="row justify-content-center">
+      <div class="col-md-6 col-lg-5">
+
+        <div class="card shadow-lg border-0">
+          <div class="card-body">
+
+            <h2 class="text-center mb-4 fw-bold">
+              💰 SmartExpense Tracker
+            </h2>
+
+            <!-- Add Expense Form -->
+            <div class="mb-3">
+              <input
+                type="text"
+                id="expTitle"
+                class="form-control mb-3"
+                placeholder="Expense title (e.g. Food)"
+              />
+
+              <input
+                type="number"
+                id="expAmount"
+                class="form-control mb-3"
+                placeholder="Amount (₹)"
+              />
+
+              <select id="expCategory" class="form-select mb-3">
+                <option value="" disabled selected>Select Category</option>
+                <option value="Food">Food</option>
+                <option value="Travel">Travel</option>
+                <option value="Shopping">Shopping</option>
+                <option value="Bills">Bills</option>
+                <option value="Other">Other</option>
+              </select>
+
+              <button id="addBtn" class="btn btn-primary w-100">
+                Add Expense
+              </button>
+            </div>
+
+            <!-- Total Display -->
+            <h4 class="text-center p-2 bg-primary text-white rounded mb-3">
+              Total: ₹ <span id="totalAmount">0</span>
+            </h4>
+
+            <!-- Expense List -->
+            <ul id="expList" class="list-group"></ul>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- JS File -->
+  <script src="./js/Expense Tracker.js"></script>
+
+</body>
+</html>
